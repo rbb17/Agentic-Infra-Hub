@@ -82,7 +82,7 @@ Stay current without drowning in AI hype. Every newsletter, blog, hub, podcast, 
 - **[OpenAI (`@OpenAI`)](https://www.youtube.com/@OpenAI)** — Developer livestreams, Codex demos, and Agents SDK engineering talks.
 - **[Andrej Karpathy (`@AndrejKarpathy`)](https://www.youtube.com/@AndrejKarpathy)** — Best-in-class deep technical explainers on LLMs, post-training, and agentic workflows.
 - **[LangChain (`@LangChain`)](https://www.youtube.com/@LangChain)** — Concise architectural explainers on context engineering, agent memory, and deep agents.
-- **[No Priors](https://www.nopriors.ai/)** & **[a16z Show](https://a16z.com/podcasts/a16z-show/)** — Executive and founder perspectives on infrastructure shifts and emerging agent platforms.
+- **[No Priors (`@NoPriorsPodcast`)](https://www.youtube.com/@NoPriorsPodcast)** & **[a16z Show](https://a16z.com/podcasts/a16z-show/)** — Executive and founder perspectives on infrastructure shifts and emerging agent platforms.
 
 ---
 
