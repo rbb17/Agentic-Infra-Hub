@@ -2,11 +2,11 @@
 
 **A high-signal, actively curated engineering resource hub for Agentic Infrastructure — skills, protocols, harnesses, sandboxes, evals, production articles, tutorials, newsletters, blogs, and builders to follow.**
 
-[![Last Commit](https://img.shields.io/github/last-commit/rbb17/ML-Engineering-Hub?style=flat-square)](https://github.com/rbb17/ML-Engineering-Hub/commits/main)
-[![Link & Quality Check](https://github.com/rbb17/ML-Engineering-Hub/actions/workflows/link-check.yml/badge.svg)](https://github.com/rbb17/ML-Engineering-Hub/actions/workflows/link-check.yml)
+[![Last Commit](https://img.shields.io/github/last-commit/rbb17/Agentic-Infra-Hub?style=flat-square)](https://github.com/rbb17/Agentic-Infra-Hub/commits/main)
+[![Link & Quality Check](https://github.com/rbb17/Agentic-Infra-Hub/actions/workflows/link-check.yml/badge.svg)](https://github.com/rbb17/Agentic-Infra-Hub/actions/workflows/link-check.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-64748b?style=flat-square)](LICENSE)
 
-> **Evolution of `ML-Engineering-Hub`:** This repository evolved from its original ML Engineering resource list into **Agentic Infra Hub** — an opinionated, engineering-first guide focused strictly on the infrastructure required to build, sandbox, evaluate, observe, and operate reliable AI agents in production. Initial catalog audited in December 2026; weekly CI checks HTTP reachability, internal links, and heading anchors.
+> **Formerly `ML-Engineering-Hub`:** This repository evolved from its original ML Engineering resource list into **Agentic Infra Hub** — an opinionated, engineering-first guide focused strictly on the infrastructure required to build, sandbox, evaluate, observe, and operate reliable AI agents in production. Initial catalog audited in December 2026; weekly CI checks HTTP reachability, internal links, and heading anchors.
 
 ---
 
